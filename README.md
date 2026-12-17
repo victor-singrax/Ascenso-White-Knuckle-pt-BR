@@ -7,9 +7,9 @@
 
 O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
-`████░░░░░░░░` **40.5%**　**Traduzidos 1361 / 3359**
+`████░░░░░░░░` **40.6%**　**Traduzidos 1364 / 3359**
 
-Pendentes **1998**　·　Para revisão **5**　·　Categorias concluídas **23/49**
+Pendentes **1995**　·　Para revisão **5**　·　Categorias concluídas **23/49**
 
 | Categoria | Progresso | Traduzidos | Para revisão |
 | :--- | :--- | ---: | ---: |
@@ -54,7 +54,7 @@ Pendentes **1998**　·　Para revisão **5**　·　Categorias concluídas **23
 | 🟢 Núcleo | `████████████` **100%** | 7 / 7 | 0 |
 | 🟢 Objetivos | `████████████` **100%** | 12 / 12 | 0 |
 | 🟢 Pausa e partida | `████████████` **100%** | 32 / 32 | 0 |
-| 🔵 Portas gravadas | `█░░░░░░░░░░░` **12.5%** | 1 / 8 | 0 |
+| 🔵 Portas gravadas | `██████░░░░░░` **50%** | 4 / 8 | 0 |
 | 🔵 QuietOS | `░░░░░░░░░░░░` **7.6%** | 10 / 130 | 0 |
 | 🟢 Recompensas | `████████████` **100%** | 2 / 2 | 0 |
 | 🟢 Regiões | `████████████` **100%** | 157 / 157 | 0 |
