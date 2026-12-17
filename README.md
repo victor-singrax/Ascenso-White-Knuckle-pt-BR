@@ -3,13 +3,13 @@
 <!-- ascenso:progress -->
 ## 🌐 White Knuckle · Português • Brasil
 
-![Progresso](https://img.shields.io/badge/Traduzidos-40%25-287ac2)
+![Progresso](https://img.shields.io/badge/Traduzidos-41%25-287ac2)
 
 O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
-`████░░░░░░░░` **40.8%**　**Traduzidos 1372 / 3359**
+`████░░░░░░░░` **41.1%**　**Traduzidos 1381 / 3359**
 
-Pendentes **1987**　·　Para revisão **5**　·　Categorias concluídas **24/49**
+Pendentes **1978**　·　Para revisão **5**　·　Categorias concluídas **25/49**
 
 | Categoria | Progresso | Traduzidos | Para revisão |
 | :--- | :--- | ---: | ---: |
@@ -28,15 +28,15 @@ Pendentes **1987**　·　Para revisão **5**　·　Categorias concluídas **24
 | 🔵 Cosméticos | `████░░░░░░░░` **39.7%** | 31 / 78 | 0 |
 | 🟢 Créditos | `████████████` **100%** | 18 / 18 | 0 |
 | 🔵 Desafios | `░░░░░░░░░░░░` **6.8%** | 2 / 29 | 0 |
-| 🔵 Desbloqueios | `██░░░░░░░░░░` **23.5%** | 84 / 356 | 1 |
+| 🔵 Desbloqueios | `██░░░░░░░░░░` **23.8%** | 85 / 356 | 1 |
 | 🟢 Descrições de itens | `████████████` **100%** | 12 / 12 | 0 |
 | ⚪ Dicas | `░░░░░░░░░░░░` **0%** | 0 / 79 | 0 |
 | ⚪ Documentos | `░░░░░░░░░░░░` **0%** | 0 / 59 | 0 |
 | 🔵 Estatísticas | `███████░░░░░` **59.6%** | 34 / 57 | 0 |
 | ⚪ Eventos | `░░░░░░░░░░░░` **0%** | 0 / 16 | 0 |
-| 🔵 Fases | `███░░░░░░░░░` **30%** | 3 / 10 | 0 |
+| 🟢 Fases | `████████████` **100%** | 10 / 10 | 0 |
 | 🔵 Gravações | `█░░░░░░░░░░░` **11.1%** | 1 / 9 | 0 |
-| ⚪ Impressora | `░░░░░░░░░░░░` **0%** | 0 / 10 | 0 |
+| 🔵 Impressora | `█░░░░░░░░░░░` **10%** | 1 / 10 | 0 |
 | 🔵 Impressora de itens | `░░░░░░░░░░░░` **6.6%** | 1 / 15 | 0 |
 | 🟢 Interações | `████████████` **100%** | 2 / 2 | 0 |
 | 🟢 Interface | `████████████` **100%** | 70 / 70 | 1 |
