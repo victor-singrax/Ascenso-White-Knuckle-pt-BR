@@ -3,11 +3,13 @@
 <!-- ascenso:progress -->
 ## 🌐 White Knuckle · Português • Brasil
 
-`████░░░░░░░░` **38.6%**　**1297 de 3357 textos traduzidos**
+O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
-**2060** pendentes　·　**5** para revisão　·　**18/49** categorias traduzidas
+`████░░░░░░░░` **38.6%**　**Traduzidos 1297 / 3357**
 
-| Categoria | Progresso | Traduzidos | Revisão |
+Pendentes **2060**　·　Para revisão **5**　·　Categorias concluídas **18/49**
+
+| Categoria | Progresso | Traduzidos | Para revisão |
 | :--- | :--- | ---: | ---: |
 | 🔵 Amuletos | `░░░░░░░░░░░░` **3%** | 2 / 66 | 0 |
 | ⚪ Anúncios de loja | `░░░░░░░░░░░░` **0%** | 0 / 6 | 0 |
@@ -58,6 +60,4 @@
 | 🟢 Solar Knight | `████████████` **100%** | 28 / 28 | 0 |
 | 🟢 Tutoriais | `████████████` **100%** | 60 / 60 | 0 |
 | 🟢 Vantagens | `████████████` **100%** | 269 / 269 | 0 |
-
-_Progresso atualizado por [Ascenso](https://github.com/victor-singrax/Ascenso)._
 <!-- /ascenso:progress -->
