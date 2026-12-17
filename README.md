@@ -7,9 +7,9 @@
 
 O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
-`████░░░░░░░░` **38.6%**　**Traduzidos 1299 / 3357**
+`████░░░░░░░░` **38.7%**　**Traduzidos 1300 / 3358**
 
-Pendentes **2058**　·　Para revisão **5**　·　Categorias concluídas **18/49**
+Pendentes **2058**　·　Para revisão **5**　·　Categorias concluídas **17/49**
 
 | Categoria | Progresso | Traduzidos | Para revisão |
 | :--- | :--- | ---: | ---: |
@@ -19,7 +19,7 @@ Pendentes **2058**　·　Para revisão **5**　·　Categorias concluídas **18
 | ⚪ Baratas | `░░░░░░░░░░░░` **0%** | 0 / 6 | 0 |
 | ⚪ Bilhetes | `░░░░░░░░░░░░` **0%** | 0 / 199 | 0 |
 | 🔵 Classificação | `█████░░░░░░░` **41.6%** | 10 / 24 | 2 |
-| 🔵 Comunicados | `█░░░░░░░░░░░` **11.5%** | 64 / 555 | 0 |
+| 🔵 Comunicados | `█░░░░░░░░░░░` **11.7%** | 65 / 555 | 0 |
 | 🟢 Configurações | `████████████` **100%** | 84 / 84 | 1 |
 | ⚪ Confirmações | `░░░░░░░░░░░░` **0%** | 0 / 4 | 0 |
 | 🔵 Conquistas | `░░░░░░░░░░░░` **3.4%** | 5 / 147 | 0 |
@@ -39,7 +39,7 @@ Pendentes **2058**　·　Para revisão **5**　·　Categorias concluídas **18
 | ⚪ Impressora | `░░░░░░░░░░░░` **0%** | 0 / 10 | 0 |
 | 🔵 Impressora de itens | `░░░░░░░░░░░░` **6.6%** | 1 / 15 | 0 |
 | 🟢 Interações | `████████████` **100%** | 2 / 2 | 0 |
-| 🟢 Interface | `████████████` **100%** | 68 / 68 | 1 |
+| 🔵 Interface | `███████████░` **98.5%** | 68 / 69 | 1 |
 | 🟢 Itens | `████████████` **100%** | 75 / 75 | 0 |
 | 🔵 Itens e criaturas | `░░░░░░░░░░░░` **4.8%** | 3 / 62 | 0 |
 | ⚪ Legendas de sons | `░░░░░░░░░░░░` **0%** | 0 / 64 | 0 |
