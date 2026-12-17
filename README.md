@@ -3,25 +3,25 @@
 <!-- ascenso:progress -->
 ## 🌐 White Knuckle · Português • Brasil
 
-![Progresso](https://img.shields.io/badge/Traduzidos-39%25-287ac2)
+![Progresso](https://img.shields.io/badge/Traduzidos-40%25-287ac2)
 
 O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
-`████░░░░░░░░` **39.7%**　**Traduzidos 1335 / 3359**
+`████░░░░░░░░` **40.4%**　**Traduzidos 1360 / 3359**
 
-Pendentes **2024**　·　Para revisão **5**　·　Categorias concluídas **18/49**
+Pendentes **1999**　·　Para revisão **5**　·　Categorias concluídas **23/49**
 
 | Categoria | Progresso | Traduzidos | Para revisão |
 | :--- | :--- | ---: | ---: |
 | 🔵 Amuletos | `░░░░░░░░░░░░` **3%** | 2 / 66 | 0 |
-| ⚪ Anúncios de loja | `░░░░░░░░░░░░` **0%** | 0 / 6 | 0 |
+| 🟢 Anúncios de loja | `████████████` **100%** | 6 / 6 | 0 |
 | 🟢 Avisos | `████████████` **100%** | 22 / 22 | 0 |
-| ⚪ Baratas | `░░░░░░░░░░░░` **0%** | 0 / 6 | 0 |
+| 🟢 Baratas | `████████████` **100%** | 6 / 6 | 0 |
 | ⚪ Bilhetes | `░░░░░░░░░░░░` **0%** | 0 / 199 | 0 |
 | 🔵 Classificação | `█████░░░░░░░` **41.6%** | 10 / 24 | 2 |
 | 🔵 Comunicados | `█░░░░░░░░░░░` **11.7%** | 65 / 555 | 0 |
 | 🟢 Configurações | `████████████` **100%** | 84 / 84 | 1 |
-| ⚪ Confirmações | `░░░░░░░░░░░░` **0%** | 0 / 4 | 0 |
+| 🟢 Confirmações | `████████████` **100%** | 4 / 4 | 0 |
 | 🔵 Conquistas | `░░░░░░░░░░░░` **4%** | 6 / 147 | 0 |
 | 🟢 Contadores | `████████████` **100%** | 1 / 1 | 0 |
 | 🟢 Controles | `████████████` **100%** | 52 / 52 | 0 |
@@ -51,12 +51,12 @@ Pendentes **2024**　·　Para revisão **5**　·　Categorias concluídas **18
 | ⚪ Mercador de baratas | `░░░░░░░░░░░░` **0%** | 0 / 12 | 0 |
 | 🟢 Modos | `████████████` **100%** | 99 / 99 | 0 |
 | ⚪ Mother | `░░░░░░░░░░░░` **0%** | 0 / 146 | 0 |
-| ⚪ Núcleo | `░░░░░░░░░░░░` **0%** | 0 / 7 | 0 |
+| 🟢 Núcleo | `████████████` **100%** | 7 / 7 | 0 |
 | 🟢 Objetivos | `████████████` **100%** | 12 / 12 | 0 |
 | 🟢 Pausa e partida | `████████████` **100%** | 32 / 32 | 0 |
 | ⚪ Portas gravadas | `░░░░░░░░░░░░` **0%** | 0 / 8 | 0 |
 | 🔵 QuietOS | `░░░░░░░░░░░░` **7.6%** | 10 / 130 | 0 |
-| ⚪ Recompensas | `░░░░░░░░░░░░` **0%** | 0 / 2 | 0 |
+| 🟢 Recompensas | `████████████` **100%** | 2 / 2 | 0 |
 | 🟢 Regiões | `████████████` **100%** | 157 / 157 | 0 |
 | ⚪ Registros de armazenamento | `░░░░░░░░░░░░` **0%** | 0 / 7 | 0 |
 | 🟢 Solar Knight | `████████████` **100%** | 28 / 28 | 0 |
