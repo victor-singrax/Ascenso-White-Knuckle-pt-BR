@@ -3,6 +3,8 @@
 <!-- ascenso:progress -->
 ## 🌐 White Knuckle · Português • Brasil
 
+![Progresso](https://img.shields.io/badge/Traduzidos-38%25-287ac2)
+
 O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
 `████░░░░░░░░` **38.6%**　**Traduzidos 1297 / 3357**
