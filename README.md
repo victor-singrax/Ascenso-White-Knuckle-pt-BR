@@ -7,9 +7,9 @@
 
 O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
-`████░░░░░░░░` **39.4%**　**Traduzidos 1324 / 3359**
+`████░░░░░░░░` **39.6%**　**Traduzidos 1332 / 3359**
 
-Pendentes **2035**　·　Para revisão **5**　·　Categorias concluídas **18/49**
+Pendentes **2027**　·　Para revisão **5**　·　Categorias concluídas **18/49**
 
 | Categoria | Progresso | Traduzidos | Para revisão |
 | :--- | :--- | ---: | ---: |
@@ -25,10 +25,10 @@ Pendentes **2035**　·　Para revisão **5**　·　Categorias concluídas **18
 | 🔵 Conquistas | `░░░░░░░░░░░░` **4%** | 6 / 147 | 0 |
 | 🟢 Contadores | `████████████` **100%** | 1 / 1 | 0 |
 | 🟢 Controles | `████████████` **100%** | 52 / 52 | 0 |
-| 🔵 Cosméticos | `███░░░░░░░░░` **28.2%** | 22 / 78 | 0 |
+| 🔵 Cosméticos | `████░░░░░░░░` **35.8%** | 28 / 78 | 0 |
 | 🟢 Créditos | `████████████` **100%** | 18 / 18 | 0 |
 | 🔵 Desafios | `░░░░░░░░░░░░` **6.8%** | 2 / 29 | 0 |
-| 🔵 Desbloqueios | `██░░░░░░░░░░` **23%** | 82 / 356 | 1 |
+| 🔵 Desbloqueios | `██░░░░░░░░░░` **23.5%** | 84 / 356 | 1 |
 | 🟢 Descrições de itens | `████████████` **100%** | 12 / 12 | 0 |
 | ⚪ Dicas | `░░░░░░░░░░░░` **0%** | 0 / 79 | 0 |
 | ⚪ Documentos | `░░░░░░░░░░░░` **0%** | 0 / 59 | 0 |
