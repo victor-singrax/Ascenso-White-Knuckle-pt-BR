@@ -3,17 +3,17 @@
 <!-- ascenso:progress -->
 ## 🌐 White Knuckle · Português • Brasil
 
-![Progresso](https://img.shields.io/badge/Traduzidos-61%25-287ac2)
+![Progresso](https://img.shields.io/badge/Traduzidos-67%25-287ac2)
 
 O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
-`███████░░░░░` **61%**　**Traduzidos 2050 / 3359**
+`████████░░░░` **67%**　**Traduzidos 2252 / 3359**
 
-Pendentes **1309**　·　Para revisão **4**　·　Categorias concluídas **41/49**
+Pendentes **1107**　·　Para revisão **8**　·　Categorias concluídas **43/49**
 
 | Categoria | Progresso | Traduzidos | Para revisão |
 | :--- | :--- | ---: | ---: |
-| 🔵 Amuletos | `█░░░░░░░░░░░` **15.1%** | 10 / 66 | 0 |
+| 🟢 Amuletos | `████████████` **100%** | 66 / 66 | 4 |
 | 🟢 Anúncios de loja | `████████████` **100%** | 6 / 6 | 0 |
 | 🟢 Avisos | `████████████` **100%** | 22 / 22 | 0 |
 | 🟢 Baratas | `████████████` **100%** | 6 / 6 | 0 |
@@ -50,7 +50,7 @@ Pendentes **1309**　·　Para revisão **4**　·　Categorias concluídas **41
 | 🟢 Menu e progresso | `████████████` **100%** | 28 / 28 | 0 |
 | 🟢 Mercador de baratas | `████████████` **100%** | 12 / 12 | 1 |
 | 🟢 Modos | `████████████` **100%** | 99 / 99 | 0 |
-| ⚪ Mother | `░░░░░░░░░░░░` **0%** | 0 / 146 | 0 |
+| 🟢 Mother | `████████████` **100%** | 146 / 146 | 0 |
 | 🟢 Núcleo | `████████████` **100%** | 7 / 7 | 0 |
 | 🟢 Objetivos | `████████████` **100%** | 12 / 12 | 0 |
 | 🟢 Pausa e partida | `████████████` **100%** | 32 / 32 | 0 |
