@@ -3,13 +3,13 @@
 <!-- ascenso:progress -->
 ## 🌐 White Knuckle · Português • Brasil
 
-![Progresso](https://img.shields.io/badge/Traduzidos-43%25-287ac2)
+![Progresso](https://img.shields.io/badge/Traduzidos-60%25-287ac2)
 
 O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
-`█████░░░░░░░` **43.3%**　**Traduzidos 1457 / 3359**
+`███████░░░░░` **60.6%**　**Traduzidos 2036 / 3359**
 
-Pendentes **1902**　·　Para revisão **5**　·　Categorias concluídas **29/49**
+Pendentes **1323**　·　Para revisão **3**　·　Categorias concluídas **40/49**
 
 | Categoria | Progresso | Traduzidos | Para revisão |
 | :--- | :--- | ---: | ---: |
@@ -18,35 +18,35 @@ Pendentes **1902**　·　Para revisão **5**　·　Categorias concluídas **29
 | 🟢 Avisos | `████████████` **100%** | 22 / 22 | 0 |
 | 🟢 Baratas | `████████████` **100%** | 6 / 6 | 0 |
 | ⚪ Bilhetes | `░░░░░░░░░░░░` **0%** | 0 / 199 | 0 |
-| 🔵 Classificação | `█████░░░░░░░` **41.6%** | 10 / 24 | 2 |
+| 🟢 Classificação | `████████████` **100%** | 24 / 24 | 0 |
 | 🔵 Comunicados | `█░░░░░░░░░░░` **11.7%** | 65 / 555 | 0 |
 | 🟢 Configurações | `████████████` **100%** | 84 / 84 | 1 |
 | 🟢 Confirmações | `████████████` **100%** | 4 / 4 | 0 |
-| 🔵 Conquistas | `░░░░░░░░░░░░` **4%** | 6 / 147 | 0 |
+| 🟢 Conquistas | `████████████` **100%** | 147 / 147 | 0 |
 | 🟢 Contadores | `████████████` **100%** | 1 / 1 | 0 |
 | 🟢 Controles | `████████████` **100%** | 52 / 52 | 0 |
-| 🔵 Cosméticos | `████░░░░░░░░` **39.7%** | 31 / 78 | 0 |
+| 🟢 Cosméticos | `████████████` **100%** | 78 / 78 | 0 |
 | 🟢 Créditos | `████████████` **100%** | 18 / 18 | 0 |
 | 🟢 Desafios | `████████████` **100%** | 29 / 29 | 0 |
 | 🔵 Desbloqueios | `██░░░░░░░░░░` **23.8%** | 85 / 356 | 1 |
 | 🟢 Descrições de itens | `████████████` **100%** | 12 / 12 | 0 |
 | ⚪ Dicas | `░░░░░░░░░░░░` **0%** | 0 / 79 | 0 |
 | ⚪ Documentos | `░░░░░░░░░░░░` **0%** | 0 / 59 | 0 |
-| 🔵 Estatísticas | `███████░░░░░` **59.6%** | 34 / 57 | 0 |
-| ⚪ Eventos | `░░░░░░░░░░░░` **0%** | 0 / 16 | 0 |
+| 🟢 Estatísticas | `████████████` **100%** | 57 / 57 | 0 |
+| 🟢 Eventos | `████████████` **100%** | 16 / 16 | 0 |
 | 🟢 Fases | `████████████` **100%** | 10 / 10 | 0 |
 | 🔵 Gravações | `█░░░░░░░░░░░` **11.1%** | 1 / 9 | 0 |
 | 🟢 Impressora | `████████████` **100%** | 10 / 10 | 0 |
-| 🔵 Impressora de itens | `░░░░░░░░░░░░` **6.6%** | 1 / 15 | 0 |
+| 🟢 Impressora de itens | `████████████` **100%** | 15 / 15 | 0 |
 | 🟢 Interações | `████████████` **100%** | 2 / 2 | 0 |
 | 🟢 Interface | `████████████` **100%** | 70 / 70 | 1 |
 | 🟢 Itens | `████████████` **100%** | 75 / 75 | 0 |
-| 🔵 Itens e criaturas | `░░░░░░░░░░░░` **4.8%** | 3 / 62 | 0 |
-| ⚪ Legendas de sons | `░░░░░░░░░░░░` **0%** | 0 / 64 | 0 |
-| 🔵 Loja | `██░░░░░░░░░░` **20.8%** | 5 / 24 | 0 |
+| 🟢 Itens e criaturas | `████████████` **100%** | 62 / 62 | 0 |
+| 🟢 Legendas de sons | `████████████` **100%** | 64 / 64 | 0 |
+| 🟢 Loja | `████████████` **100%** | 24 / 24 | 0 |
 | 🟢 Melhorias | `████████████` **100%** | 60 / 60 | 0 |
 | 🟢 Mensagens | `████████████` **100%** | 28 / 28 | 0 |
-| 🔵 Mensagens de morte | `░░░░░░░░░░░░` **1.5%** | 1 / 63 | 0 |
+| 🟢 Mensagens de morte | `████████████` **100%** | 63 / 63 | 0 |
 | 🟢 Menu e progresso | `████████████` **100%** | 28 / 28 | 0 |
 | 🟢 Mercador de baratas | `████████████` **100%** | 12 / 12 | 0 |
 | 🟢 Modos | `████████████` **100%** | 99 / 99 | 0 |
@@ -55,7 +55,7 @@ Pendentes **1902**　·　Para revisão **5**　·　Categorias concluídas **29
 | 🟢 Objetivos | `████████████` **100%** | 12 / 12 | 0 |
 | 🟢 Pausa e partida | `████████████` **100%** | 32 / 32 | 0 |
 | 🟢 Portas gravadas | `████████████` **100%** | 8 / 8 | 0 |
-| 🔵 QuietOS | `░░░░░░░░░░░░` **7.6%** | 10 / 130 | 0 |
+| 🟢 QuietOS | `████████████` **100%** | 130 / 130 | 0 |
 | 🟢 Recompensas | `████████████` **100%** | 2 / 2 | 0 |
 | 🟢 Regiões | `████████████` **100%** | 157 / 157 | 0 |
 | ⚪ Registros de armazenamento | `░░░░░░░░░░░░` **0%** | 0 / 7 | 0 |
