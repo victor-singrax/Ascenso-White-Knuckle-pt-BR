@@ -3,13 +3,13 @@
 <!-- ascenso:progress -->
 ## 🌐 White Knuckle · Português • Brasil
 
-![Progresso](https://img.shields.io/badge/Traduzidos-67%25-287ac2)
+![Progresso](https://img.shields.io/badge/Traduzidos-71%25-287ac2)
 
 O [Ascenso](https://github.com/victor-singrax/Ascenso) usa este repositório para salvar e sincronizar o progresso da tradução. No editor, você pode traduzir e revisar textos, testar as mudanças no White Knuckle com o jogo aberto e exportar o mod.
 
-`████████░░░░` **67.2%**　**Traduzidos 2260 / 3359**
+`████████░░░░` **71.3%**　**Traduzidos 2398 / 3359**
 
-Pendentes **1099**　·　Para revisão **8**　·　Categorias concluídas **44/49**
+Pendentes **961**　·　Para revisão **8**　·　Categorias concluídas **44/49**
 
 | Categoria | Progresso | Traduzidos | Para revisão |
 | :--- | :--- | ---: | ---: |
@@ -19,7 +19,7 @@ Pendentes **1099**　·　Para revisão **8**　·　Categorias concluídas **44
 | 🟢 Baratas | `████████████` **100%** | 6 / 6 | 0 |
 | ⚪ Bilhetes | `░░░░░░░░░░░░` **0%** | 0 / 199 | 0 |
 | 🟢 Classificação | `████████████` **100%** | 24 / 24 | 0 |
-| 🔵 Comunicados | `█░░░░░░░░░░░` **11.5%** | 64 / 555 | 0 |
+| 🔵 Comunicados | `████░░░░░░░░` **36.3%** | 202 / 555 | 0 |
 | 🟢 Configurações | `████████████` **100%** | 84 / 84 | 1 |
 | 🟢 Confirmações | `████████████` **100%** | 4 / 4 | 0 |
 | 🟢 Conquistas | `████████████` **100%** | 147 / 147 | 0 |
